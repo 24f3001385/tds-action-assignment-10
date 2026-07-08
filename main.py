@@ -6,9 +6,10 @@ from fastapi.responses import JSONResponse
 app = FastAPI()
 
 # --- CONFIGURATION ---
+# --- CONFIGURATION ---
 ALLOWED_ORIGINS = {
-    "https://exam.sanand.workers.dev/tds-2026-05-ga2",
-    # Add the exam page origin here if it differs (e.g., "https://grader.example.com")
+    "https://app-5ca1lz.example.com",
+    "https://exam.sanand.workers.dev",  # Added the exam page origin
 }
 YOUR_EMAIL = "24f3001385@ds.study.iitm.ac.in"  # Replace with your actual logged-in email
 RATE_LIMIT_WINDOW = 10.0  # seconds
