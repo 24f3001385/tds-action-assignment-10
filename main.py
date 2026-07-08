@@ -1,16 +1,16 @@
 import time
 import uuid
 from fastapi import FastAPI, Request, Response, status
-from fastapi.responses import JSONResultResponse, JSONResponse
+from fastapi.responses import JSONResponse
 
 app = FastAPI()
 
 # --- CONFIGURATION ---
 ALLOWED_ORIGINS = {
-    "https://app-5ca1lz.example.com",
+    "https://exam.sanand.workers.dev/tds-2026-05-ga2",
     # Add the exam page origin here if it differs (e.g., "https://grader.example.com")
 }
-YOUR_EMAIL = "your_email@example.com"  # Replace with your actual logged-in email
+YOUR_EMAIL = "24f3001385@ds.study.iitm.ac.in"  # Replace with your actual logged-in email
 RATE_LIMIT_WINDOW = 10.0  # seconds
 RATE_LIMIT_BUCKET = 12    # max requests
 
